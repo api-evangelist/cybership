@@ -1,0 +1,27 @@
+aid: cybership
+name: Cybership
+description: 'Cybership is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/cybership/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-11-25'
+modified: '2026-11-25'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://cybership.io
+- type: Documentation
+  url: https://support.cybership.io/docs/shipos/api
+x-submission-notes: 3PL warehouse management API + MCP; OpenAPI https://support.cybership.io/swagger.json
+x-submission-probe: root 200, invented 404, swagger.json 200 (2.2MB)
