@@ -64,5 +64,151 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cybership is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://cybership.io
+Cybership provides a cloud‑based warehouse management system (WMS) for third‑party logistics (3PL) providers and brands. Their platform supports multi‑client inventory, order fulfillment, shipping label generation, billing automation, and offers APIs and webhooks for integration. The service includes a sandbox for developers and AI agents via the Cybership MCP, enabling automated workflows across fulfillment operations.
+
+**Areas:** Warehouse Management · 3PL · Fulfillment · Automation · Billing · Integrations · API · Inventory
+
+## Cybership on APIs.io
+
+Everything profiled for Cybership is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cybership/](https://apis.io/providers/cybership/)** — or go straight to one of the APIs or properties below.
+
+### APIs (33)
+
+- [Cybership Fulfillment Orders API](https://apis.io/apis/cybership/cybership-fulfillment-orders-api/) — The Fulfillment Orders API from Cybership — 2 operation(s) for fulfillment orders.
+- [Cybership Merchant Products API](https://apis.io/apis/cybership/cybership-merchant-products-api/) — The Merchant Products API from Cybership — 2 operation(s) for merchant products.
+- [Cybership Merchant Vendors API](https://apis.io/apis/cybership/cybership-merchant-vendors-api/) — The Merchant Vendors API from Cybership — 2 operation(s) for merchant vendors.
+- [Cybership ShipOS Carrier integrations API](https://apis.io/apis/cybership/cybership-shipos-carrier-integrations-api/) — The ShipOS Carrier integrations API from Cybership — 2 operation(s) for shipos carrier integrations.
+- [Cybership ShipOS Cartons API](https://apis.io/apis/cybership/cybership-shipos-cartons-api/) — The ShipOS Cartons API from Cybership — 2 operation(s) for shipos cartons.
+- [Cybership ShipOS Charges API](https://apis.io/apis/cybership/cybership-shipos-charges-api/) — The ShipOS Charges API from Cybership — 19 operation(s) for shipos charges.
+- [Cybership ShipOS Draft Orders API](https://apis.io/apis/cybership/cybership-shipos-draft-orders-api/) — The ShipOS Draft Orders API from Cybership — 3 operation(s) for shipos draft orders.
+- [Cybership ShipOS Files API](https://apis.io/apis/cybership/cybership-shipos-files-api/) — The ShipOS Files API from Cybership — 2 operation(s) for shipos files.
+- [Cybership ShipOS Fulfillment Delegations API](https://apis.io/apis/cybership/cybership-shipos-fulfillment-delegations-api/) — The ShipOS Fulfillment Delegations API from Cybership — 2 operation(s) for shipos fulfillment delegations.
+- [Cybership ShipOS Fulfillment Orders API](https://apis.io/apis/cybership/cybership-shipos-fulfillment-orders-api/) — The ShipOS Fulfillment Orders API from Cybership — 14 operation(s) for shipos fulfillment orders.
+- [Cybership ShipOS Fulfillments API](https://apis.io/apis/cybership/cybership-shipos-fulfillments-api/) — The ShipOS Fulfillments API from Cybership — 3 operation(s) for shipos fulfillments.
+- [Cybership ShipOS Invoices API](https://apis.io/apis/cybership/cybership-shipos-invoices-api/) — The ShipOS Invoices API from Cybership — 2 operation(s) for shipos invoices.
+- [Cybership ShipOS Location Types API](https://apis.io/apis/cybership/cybership-shipos-location-types-api/) — The ShipOS Location Types API from Cybership — 2 operation(s) for shipos location types.
+- [Cybership ShipOS Locations API](https://apis.io/apis/cybership/cybership-shipos-locations-api/) — The ShipOS Locations API from Cybership — 3 operation(s) for shipos locations.
+- [Cybership ShipOS Orders API](https://apis.io/apis/cybership/cybership-shipos-orders-api/) — The ShipOS Orders API from Cybership — 7 operation(s) for shipos orders.
+- [Cybership ShipOS Packages API](https://apis.io/apis/cybership/cybership-shipos-packages-api/) — The ShipOS Packages API from Cybership — 6 operation(s) for shipos packages.
+- [Cybership ShipOS Picking Sessions API](https://apis.io/apis/cybership/cybership-shipos-picking-sessions-api/) — The ShipOS Picking Sessions API from Cybership — 8 operation(s) for shipos picking sessions.
+- [Cybership ShipOS Product Listing Variants API](https://apis.io/apis/cybership/cybership-shipos-product-listing-variants-api/) — The ShipOS Product Listing Variants API from Cybership — 2 operation(s) for shipos product listing variants.
+- [Cybership ShipOS Product Listings API](https://apis.io/apis/cybership/cybership-shipos-product-listings-api/) — The ShipOS Product Listings API from Cybership — 2 operation(s) for shipos product listings.
+- [Cybership ShipOS Product Stock API](https://apis.io/apis/cybership/cybership-shipos-product-stock-api/) — The ShipOS Product Stock API from Cybership — 3 operation(s) for shipos product stock.
+- [Cybership ShipOS Products API](https://apis.io/apis/cybership/cybership-shipos-products-api/) — The ShipOS Products API from Cybership — 2 operation(s) for shipos products.
+- [Cybership ShipOS Purchase Orders API](https://apis.io/apis/cybership/cybership-shipos-purchase-orders-api/) — The ShipOS Purchase Orders API from Cybership — 2 operation(s) for shipos purchase orders.
+- [Cybership ShipOS Rate Cards API](https://apis.io/apis/cybership/cybership-shipos-rate-cards-api/) — The ShipOS Rate Cards API from Cybership — 3 operation(s) for shipos rate cards.
+- [Cybership ShipOS Returns API](https://apis.io/apis/cybership/cybership-shipos-returns-api/) — The ShipOS Returns API from Cybership — 5 operation(s) for shipos returns.
+- [Cybership ShipOS Shipment Mappings API](https://apis.io/apis/cybership/cybership-shipos-shipment-mappings-api/) — The ShipOS Shipment Mappings API from Cybership — 2 operation(s) for shipos shipment mappings.
+- [Cybership ShipOS Shipping Labels API](https://apis.io/apis/cybership/cybership-shipos-shipping-labels-api/) — The ShipOS Shipping Labels API from Cybership — 4 operation(s) for shipos shipping labels.
+- [Cybership ShipOS Shops API](https://apis.io/apis/cybership/cybership-shipos-shops-api/) — The ShipOS Shops API from Cybership — 2 operation(s) for shipos shops.
+- [Cybership ShipOS Totes API](https://apis.io/apis/cybership/cybership-shipos-totes-api/) — The ShipOS Totes API from Cybership — 4 operation(s) for shipos totes.
+- [Cybership ShipOS Vendors API](https://apis.io/apis/cybership/cybership-shipos-vendors-api/) — The ShipOS Vendors API from Cybership — 2 operation(s) for shipos vendors.
+- [Cybership ShipOS Warehouses API](https://apis.io/apis/cybership/cybership-shipos-warehouses-api/) — The ShipOS Warehouses API from Cybership — 2 operation(s) for shipos warehouses.
+- [Cybership ShipOS Webhooks API](https://apis.io/apis/cybership/cybership-shipos-webhooks-api/) — The ShipOS Webhooks API from Cybership — 6 operation(s) for shipos webhooks.
+- [Cybership ShipOS Work Orders API](https://apis.io/apis/cybership/cybership-shipos-work-orders-api/) — The ShipOS Work Orders API from Cybership — 3 operation(s) for shipos work orders.
+- [Cybership Token API](https://apis.io/apis/cybership/cybership-token-api/) — The Token API from Cybership — 1 operation(s) for token.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [APIPublicExpandedOrder](https://apis.io/schemas/cybership/cybership-apipublic-expanded-order/)
+- [APIPublicExpandedOrderWithActions](https://apis.io/schemas/cybership/cybership-apipublic-expanded-order-with-actions/)
+- [APIPublicExpandedPackage](https://apis.io/schemas/cybership/cybership-apipublic-expanded-package/)
+- [APIPublicExpandedPackageWithActions](https://apis.io/schemas/cybership/cybership-apipublic-expanded-package-with-actions/)
+- [APIPublicMinimalOrder](https://apis.io/schemas/cybership/cybership-apipublic-minimal-order/)
+- [APIPublicUpdateOrderPriorityResponse](https://apis.io/schemas/cybership/cybership-apipublic-update-order-priority-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cybership Context](https://apis.io/jsonld/cybership/cybership-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cybership API Rules](https://apis.io/rules/cybership/cybership-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Cybership Authentication](https://apis.io/security/cybership/cybership-authentication/)
+- [Cybership Domain Security](https://apis.io/security/cybership/cybership-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://cybership.io)
+- [Documentation](https://support.cybership.io/docs/shipos/api)
+- [Getting started](https://support.cybership.io/docs/shipos/api/getting-started)
+- [API reference](https://support.cybership.io/swagger.json)
+- [Pricing](https://cybership.io/pricing)
+- [Support](https://support.cybership.io)
+- [Changelog](https://cybership.io/releases)
+- [Blog](https://cybership.io/blog)
+- [Terms of service](https://cybership.io/terms-of-service)
+- [Privacy policy](https://cybership.io/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 51.1** — developing · rubric 0.28.0 · scored 2026-11-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 63.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 25.5 |
+
+**Agent readiness 50.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cybership/](https://apis.io/providers/cybership/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Cybership: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/cybership/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
