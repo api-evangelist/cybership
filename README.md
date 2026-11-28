@@ -72,7 +72,7 @@ Cybership provides a cloud‑based warehouse management system (WMS) for third�
 
 Everything profiled for Cybership is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cybership/](https://apis.io/providers/cybership/)** — or go straight to one of the APIs or properties below.
 
-### APIs (33)
+### APIs (34)
 
 - [Cybership Fulfillment Orders API](https://apis.io/apis/cybership/cybership-fulfillment-orders-api/) — The Fulfillment Orders API from Cybership — 2 operation(s) for fulfillment orders.
 - [Cybership Merchant Products API](https://apis.io/apis/cybership/cybership-merchant-products-api/) — The Merchant Products API from Cybership — 2 operation(s) for merchant products.
@@ -107,21 +107,48 @@ Everything profiled for Cybership is published on APIs.io rather than in this re
 - [Cybership ShipOS Webhooks API](https://apis.io/apis/cybership/cybership-shipos-webhooks-api/) — The ShipOS Webhooks API from Cybership — 6 operation(s) for shipos webhooks.
 - [Cybership ShipOS Work Orders API](https://apis.io/apis/cybership/cybership-shipos-work-orders-api/) — The ShipOS Work Orders API from Cybership — 3 operation(s) for shipos work orders.
 - [Cybership Token API](https://apis.io/apis/cybership/cybership-token-api/) — The Token API from Cybership — 1 operation(s) for token.
+- [Cybership Main API](https://apis.io/apis/cybership/cybership-main-api/) — Primary API for Cybership providing fulfillment, merchant, and shipos operations.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### JSON Schema (6)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Cybership Agentic Access](https://apis.io/agentic-access/cybership/cybership-agentic-access/)
+
+#### JSON Schema (121)
 
 The data models the API reads and writes.
 
-- [APIPublicExpandedOrder](https://apis.io/schemas/cybership/cybership-apipublic-expanded-order/)
-- [APIPublicExpandedOrderWithActions](https://apis.io/schemas/cybership/cybership-apipublic-expanded-order-with-actions/)
-- [APIPublicExpandedPackage](https://apis.io/schemas/cybership/cybership-apipublic-expanded-package/)
-- [APIPublicExpandedPackageWithActions](https://apis.io/schemas/cybership/cybership-apipublic-expanded-package-with-actions/)
-- [APIPublicMinimalOrder](https://apis.io/schemas/cybership/cybership-apipublic-minimal-order/)
-- [APIPublicUpdateOrderPriorityResponse](https://apis.io/schemas/cybership/cybership-apipublic-update-order-priority-response/)
+- [APIAcquireLockResponse](https://apis.io/schemas/cybership/cybership-apiacquire-lock-response/)
+- [APIBaseShipmentMapping](https://apis.io/schemas/cybership/cybership-apibase-shipment-mapping/)
+- [APIBaseShipmentMappingWithActions](https://apis.io/schemas/cybership/cybership-apibase-shipment-mapping-with-actions/)
+- [APIByFulfillmentOrderIdsPickingSessionResponse](https://apis.io/schemas/cybership/cybership-apiby-fulfillment-order-ids-picking-session-response/)
+- [APICreateCartonInput](https://apis.io/schemas/cybership/cybership-apicreate-carton-input/)
+- [APICreateDraftOrderInput](https://apis.io/schemas/cybership/cybership-apicreate-draft-order-input/)
+- [APICreateFileInput](https://apis.io/schemas/cybership/cybership-apicreate-file-input/)
+- [APICreateFulfillmentDelegationInput](https://apis.io/schemas/cybership/cybership-apicreate-fulfillment-delegation-input/)
+- [APICreateInvoiceInput](https://apis.io/schemas/cybership/cybership-apicreate-invoice-input/)
+- [APICreateLocationTypeInput](https://apis.io/schemas/cybership/cybership-apicreate-location-type-input/)
+- [APICreateMaterialsChargeInput](https://apis.io/schemas/cybership/cybership-apicreate-materials-charge-input/)
+- [APICreateMultiItemBatchInput](https://apis.io/schemas/cybership/cybership-apicreate-multi-item-batch-input/)
+- [APICreatePickingChargeInput](https://apis.io/schemas/cybership/cybership-apicreate-picking-charge-input/)
+- [APICreateRateCardInput](https://apis.io/schemas/cybership/cybership-apicreate-rate-card-input/)
+- [APICreateReturnFromOrderRequest](https://apis.io/schemas/cybership/cybership-apicreate-return-from-order-request/)
+- [APICreateShipmentMappingInput](https://apis.io/schemas/cybership/cybership-apicreate-shipment-mapping-input/)
+- [APICreateShippingChargeInput](https://apis.io/schemas/cybership/cybership-apicreate-shipping-charge-input/)
+- [APICreateStandaloneReturnRequest](https://apis.io/schemas/cybership/cybership-apicreate-standalone-return-request/)
+- [APICreateStorageChargeInput](https://apis.io/schemas/cybership/cybership-apicreate-storage-charge-input/)
+- [APICreateWarehouseInput](https://apis.io/schemas/cybership/cybership-apicreate-warehouse-input/)
+- [APIExpandedCarrierIntegrationWithActions](https://apis.io/schemas/cybership/cybership-apiexpanded-carrier-integration-with-actions/)
+- [APIExpandedCarton](https://apis.io/schemas/cybership/cybership-apiexpanded-carton/)
+- [APIExpandedCartonWithActions](https://apis.io/schemas/cybership/cybership-apiexpanded-carton-with-actions/)
+- [APIExpandedCharge](https://apis.io/schemas/cybership/cybership-apiexpanded-charge/)
+- [APIExpandedChargeWithActions](https://apis.io/schemas/cybership/cybership-apiexpanded-charge-with-actions/)
+- …and 96 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -159,23 +186,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.1** — developing · rubric 0.28.0 · scored 2026-11-25
+**Kin Score 52.2** — developing · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 63.1 |
+| Discoverability | 73.2 |
+| Contract quality | 64.9 |
 | Contract governance | 79.1 |
 | Operational transparency | 21.4 |
 | Developer ergonomics | 54.0 |
 | Access clarity | 25.5 |
 
-**Agent readiness 50.5** — agent-ready (gated down from agent-native)
+**Agent readiness 52.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -183,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -196,6 +223,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
